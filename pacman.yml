@@ -16,11 +16,20 @@ jobs:
     timeout-minutes: 5
 
     steps:
-      - name: Gerar SVG do Pac-Man em tons de rosa
+      - name: Gerar SVG do Pac-Man
         uses: abozanona/pacman-contribution-graph@main
         with:
           github_user_name: ${{ github.repository_owner }}
-          theme: pink
+
+      - name: Pintar o Pac-Man em tons de rosa
+        run: |
+          for file in dist/*.svg; do
+            # Troca os verdes dos commits por tons de rosa
+            sed -i 's/#9be9a8/#ffb6c1/gi; s/#40c463/#ff85b3/gi; s/#30a14e/#e94b78/gi; s/#216e39/#c71585/gi' "$file"
+            sed -i 's/#0e4429/#880e4f/gi; s/#006d32/#ad1457/gi; s/#26a641/#e91e63/gi; s/#39d353/#ff69b4/gi' "$file"
+            # Troca os quadradinhos vazios e paredes por rosa bem clarinho / vinho
+            sed -i 's/#ebedf0/#fff0f5/gi; s/#161b22/#24131c/gi' "$file"
+          done
 
       - name: Salvar na branch output
         uses: crazy-max/ghaction-github-pages@v3.1.0
