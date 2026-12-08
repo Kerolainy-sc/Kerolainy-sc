@@ -1,115 +1,101 @@
 <div align="center">
 
-  <!-- 1. CAPA DO PINTEREST (https://pin.it/f3jDebAvs) -->
-  <!-- Abra o link, clique com o botão direito na imagem -> "Copiar endereço da imagem" (i.pinimg.com/...) -->
-  <img src="https://pin.it/f3jDebAvs" width="100%" alt="Capa Kerolainy-sc (LAIN)" />
+  <!-- 1. INÍCIO (Pin 644296290484137816) -->
+  <!-- Dica: abra o pin, clique com o botão direito na imagem/GIF -> "Copiar endereço da imagem" (ou arraste o arquivo direto no editor do GitHub) -->
+  <img src="COLAR_AQUI_LINK_DIRETO_INICIO" width="345" alt="Imagem Inicial" />
 
   <br /><br />
 
-  <!-- TÍTULO DIGITANDO -->
+  <!-- TÍTULO ANIMADO -->
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=26&duration=3000&pause=1000&color=E94B78&center=true&vCenter=true&width=850&lines=Kerolainy+Oliveira+(LAIN);Engenharia+de+Software+%E2%80%A2+UCB;L%C3%B3gica%2C+Dados+%26+Desenvolvimento" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=26&duration=3000&pause=1000&color=E94B78&center=true&vCenter=true&width=850&lines=Kerolainy+Oliveira;Engenharia+de+Software+%E2%80%A2+UCB;Desenvolvimento%2C+L%C3%B3gica+%26+Banco+de+Dados" alt="Typing SVG" />
   </a>
 
   <br />
 
-  <!-- BADGES DE DESTAQUE -->
+  <!-- BADGES -->
   <img src="https://img.shields.io/badge/Bras%C3%ADlia%2C%20DF-F7A8C4?style=for-the-badge&labelColor=49313D" />
-  <img src="https://img.shields.io/badge/UCB-Eng.%20de%20Software-E94B78?style=for-the-badge&labelColor=49313D" />
-  <img src="https://img.shields.io/badge/Handle-LAIN-FFF0F5?style=for-the-badge&labelColor=49313D" />
-
-  <br /><br />
-
-  <i>"Transformando lógica em sistemas organizados e funcionais."</i>
+  <img src="https://img.shields.io/badge/UCB-Engenharia%20de%20Software-E94B78?style=for-the-badge&labelColor=49313D" />
+  <img src="https://img.shields.io/badge/GitHub-Kerolainy--sc-FFF0F5?style=for-the-badge&labelColor=49313D" />
 
 </div>
 
 <br />
 
-<img src="https://capsule-render.vercel.app/api?type=rect&height=4&color=0:FFF0F5,50:E94B78,100:FFF0F5" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=rect&height=3&color=0:FFF0F5,50:E94B78,100:FFF0F5" width="100%" />
 
 ## ✦ Sobre mim
 
 <table>
   <tr>
-    <td width="68%" valign="top">
+    <td width="100%" valign="top">
       <p>
-        Sou <b>Kerolainy Oliveira</b> (<b>LAIN</b>), estudante de <b>Engenharia de Software</b> na <b>Universidade Católica de Brasília (UCB)</b>. Construo projetos focados em lógica de programação, organização de dados e clareza na estrutura do código.
+        Olá! Sou <b>Kerolainy Oliveira</b>, graduanda em <b>Engenharia de Software</b> pela <b>Universidade Católica de Brasília (UCB)</b>. Dedico meus estudos à construção de sistemas bem estruturados, lógica de programação e modelagem de bancos de dados.
       </p>
       <br />
       <table width="100%">
+        <tr>
+          <td width="32%"><b>Formação</b></td>
+          <td>Bacharelado em Engenharia de Software — UCB</td>
+        </tr>
         <tr>
           <td><b>Localização</b></td>
           <td>Brasília, DF — Brasil</td>
         </tr>
         <tr>
-          <td><b>Curso</b></td>
-          <td>Engenharia de Software (UCB)</td>
+          <td><b>Foco técnico</b></td>
+          <td>Lógica de Programação, Banco de Dados, Automação e Segurança</td>
         </tr>
         <tr>
-          <td><b>Áreas de interesse</b></td>
-          <td>Programação, Banco de Dados, Automação, Cibersegurança</td>
-        </tr>
-        <tr>
-          <td><b>Estilo visual</b></td>
-          <td>Design limpo, documentação clara e estética rosé</td>
+          <td><b>Objetivo</b></td>
+          <td>Atuar na área de Tecnologia da Informação aplicando boas práticas de desenvolvimento</td>
         </tr>
       </table>
-    </td>
-    <td width="32%" align="center" valign="middle">
-      <!-- 3. IMAGEM DECORATIVA DO PINTEREST (https://pin.it/6RLEFtbS3) -->
-      <!-- Substitua pelo link direto da imagem (i.pinimg.com/...) -->
-      <img src="https://pin.it/6RLEFtbS3" width="215" alt="Card Visual" />
-      <br /><br />
-      <code>LAIN • DEV PROFILE</code>
     </td>
   </tr>
 </table>
 
 <br />
 
-<img src="https://capsule-render.vercel.app/api?type=rect&height=4&color=0:FFF0F5,50:F7A8C4,100:FFF0F5" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=rect&height=3&color=0:FFF0F5,50:F7A8C4,100:FFF0F5" width="100%" />
 
-## ✦ O que estou aprendendo
+## ✦ Tecnologias e aprendizado
 
 <table>
   <tr>
-    <td width="32%" align="center" valign="middle">
-      <!-- 2. IMAGEM DE ESTUDOS DO PINTEREST (https://pin.it/2wRMVmGov) -->
-      <!-- Substitua pelo link direto da imagem (i.pinimg.com/...) -->
-      <img src="https://pin.it/2wRMVmGov" width="215" alt="Estudos em Tecnologia" />
-      <br /><br />
-      <code>LEARNING & BUILDING</code>
+    <td width="36%" align="center" valign="middle">
+      <!-- 2. O QUE ESTOU APRENDENDO (Pin 931260029177448744) -->
+      <img src="COLAR_AQUI_LINK_DIRETO_APRENDENDO" width="345" alt="Estudos e Tecnologia" />
     </td>
-    <td width="68%" valign="top">
+    <td width="64%" valign="top">
       <p>
-        Desenvolvendo base prática em algoritmos, estruturas de dados, modelagem relacional e versionamento:
+        Ferramentas, linguagens e fundamentos que venho praticando em projetos acadêmicos e pessoais:
       </p>
       <br />
       <p>
-        <img src="https://skillicons.dev/icons?i=c,py,mysql,git,github,vscode,arduino&theme=light" alt="Skills Icons" />
+        <img src="https://skillicons.dev/icons?i=c,py,mysql,git,github,vscode,arduino&theme=light" alt="Tecnologias" />
       </p>
       <br />
       <table width="100%">
         <tr>
-          <td width="35%"><b>C & Lógica</b></td>
-          <td width="65%"><code>██████████░░</code> <code>structs, funções, vetores, loops</code></td>
+          <td width="34%"><b>Linguagem C</b></td>
+          <td>Structs, ponteiros, funções modulares, vetores e manipulação de arquivos</td>
         </tr>
         <tr>
-          <td><b>SQL & Modelagem</b></td>
-          <td><code>█████████░░░</code> <code>DER, modelagem relacional, consultas</code></td>
+          <td><b>Banco de Dados</b></td>
+          <td>Modelagem conceitual e lógica (DER), SQL e MySQL</td>
         </tr>
         <tr>
           <td><b>Python</b></td>
-          <td><code>███████░░░░░</code> <code>scripts, lógica e automação</code></td>
+          <td>Automação de tarefas, lógica e estruturação de scripts</td>
         </tr>
         <tr>
-          <td><b>Git & GitHub</b></td>
-          <td><code>█████████░░░</code> <code>commits, repositórios e documentação</code></td>
+          <td><b>Versionamento</b></td>
+          <td>Git, GitHub, organização de repositórios e documentação técnica</td>
         </tr>
         <tr>
-          <td><b>Arduino / ESP8266</b></td>
-          <td><code>██████░░░░░░</code> <code>prototipagem e eletrônica</code></td>
+          <td><b>Sistemas Embarcados</b></td>
+          <td>Prototipagem com Arduino e ESP8266</td>
         </tr>
       </table>
     </td>
@@ -118,26 +104,26 @@
 
 <br />
 
-<img src="https://capsule-render.vercel.app/api?type=rect&height=4&color=0:FFF0F5,50:E94B78,100:FFF0F5" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=rect&height=3&color=0:FFF0F5,50:E94B78,100:FFF0F5" width="100%" />
 
 ## ✦ Projetos em destaque
 
 <div align="center">
 
-| Projeto | Resumo | Stack |
+| Projeto | Descrição | Tecnologias |
 | :--- | :--- | :---: |
-| **Hello Cherry Pet** | Sistema de gerenciamento em terminal para pet shop e clínica veterinária, com login, cadastros vinculados, serviços e relatórios. | `C` `GCC` |
-| **L.U.N.A. (Dream Glow)** | Proposta de assistente voltado à segurança e letramento digital feminino desenvolvida em Hackathon. | `Prototipagem` `UX` `IA` |
-| **Modelagem de Banco de Dados** | Projetos conceituais e lógicos para clínica veterinária e loja de maquiagem com DER e SQL. | `brModelo` `MySQL` |
-| **Cantina UCB** | Aplicação de console para controle de pedidos, quantidades e cálculo de descontos. | `C` `CLI` |
+| **Hello Cherry Pet** | Sistema de gerenciamento em terminal para pet shop e clínica veterinária, com autenticação, cadastros relacionais e relatórios financeiros. | `C` `GCC` |
+| **L.U.N.A.** | Solução voltada à segurança e ao letramento digital feminino desenvolvida colaborativamente em Hackathon. | `Prototipagem` `UX` `IA` |
+| **Modelagem de Banco de Dados** | Projetos completos de modelagem conceitual e lógica para clínica veterinária e comércio utilizando DER e SQL. | `brModelo` `MySQL` |
+| **Cantina UCB** | Aplicação de console em C para registro de pedidos, controle de quantidades e cálculo automático de descontos. | `C` `CLI` |
 
 </div>
 
 <br />
 
-<img src="https://capsule-render.vercel.app/api?type=rect&height=4&color=0:FFF0F5,50:F7A8C4,100:FFF0F5" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=rect&height=3&color=0:FFF0F5,50:F7A8C4,100:FFF0F5" width="100%" />
 
-## ✦ Métricas e atividade
+## ✦ Estatísticas no GitHub
 
 <div align="center">
 
@@ -160,9 +146,14 @@
 
   <br /><br />
 
+  <!-- 3. FINAL (Pin 1043568544914266660) -->
+  <img src="COLAR_AQUI_LINK_DIRETO_FINAL" width="345" alt="Imagem Final" />
+
+  <br /><br />
+
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:49313D,50:E94B78,100:F7A8C4&height=115&section=footer" width="100%" />
 
-  <b>Kerolainy-sc (LAIN)</b><br />
+  <b>Kerolainy Oliveira</b><br />
   <sub>Engenharia de Software • Universidade Católica de Brasília</sub>
 
 </div>
