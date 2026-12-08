@@ -174,8 +174,8 @@ Olá! Sou **Kerolainy Oliveira**, graduanda em **Engenharia de Software** pela *
 
   <br /><br />
 
-  <!-- Gráfico de Contribuições com Cobrinha em Degradê Rosa -->
-  <picture>
+<!-- Gráfico 3D Isométrico Rosa -->
+  <img src="https://github-profile-3d-contrib.vercel.app/api?username=Kerolainy-sc&theme=rose" alt="Gráfico 3D de Contribuições" width="100%" />
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Kerolainy-sc/Kerolainy-sc/output/github-contribution-grid-snake-dark.svg">
     <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Kerolainy-sc/Kerolainy-sc/output/github-contribution-grid-snake.svg">
     <img alt="Gráfico de contribuições Cobrinha em Degradê Rosa" src="https://raw.githubusercontent.com/Kerolainy-sc/Kerolainy-sc/output/github-contribution-grid-snake.svg" width="100%" />
