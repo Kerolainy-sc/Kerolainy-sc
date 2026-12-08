@@ -3,13 +3,13 @@
   <!-- INÍCIO: SAILOR COM AS ASINHAS MAIORES E PROPORCIONAIS -->
   <img src="./kawaii-wing-left.gif" width="155" alt="Asa Rosa Esquerda" />
   <img src="https://media1.tenor.com/m/_v4-zTynkzAAAAAC/sailor-moon-sailor-mini-moon.gif" width="320" alt="Sailor Moon Sailor Mini Moon GIF" />
-  <img src="./wing-pink.gif" width="165" alt="Asa Rosa Direita" />
+  <img src="./wing-pink.gif" width="155" alt="Asa Rosa Direita" />
 
   <br /><br />
 
   <!-- TÍTULO PRINCIPAL ANIMADO -->
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=26&duration=3000&pause=1000&color=E94B78&center=true&vCenter=true&width=850&lines=Kerolainy+Oliveira;Engenharia+de+Software+%E2%80%A2+UCB;Desenvolvimento%2C+L%C3%B3gica+%26+Banco+de+Dados" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=26&duration=3000&pause=1000&color=E94B78&center=true&vCenter=true&width=850&lines=Kerolainy+Oliveira;Engenharia+de+Software+%E2%80%A2+UCB;Ciberseguran%C3%A7a%2C+Automa%C3%A7%C3%A3o+%26+Banco+de+Dados" alt="Typing SVG" />
   </a>
 
   <br />
@@ -28,14 +28,14 @@
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=22&duration=2600&pause=1200&color=E94B78&center=true&vCenter=true&width=440&height=36&lines=%E2%9C%A6+Sobre+mim;%E2%9C%A6+Perfil+%26+Forma%C3%A7%C3%A3o" alt="Sobre mim animado" />
 </div>
 
-Olá! Sou **Kerolainy Oliveira**, graduanda em **Engenharia de Software** pela **Universidade Católica de Brasília (UCB)**. Dedico meus estudos à construção de sistemas bem estruturados, lógica de programação e modelagem de bancos de dados.
+Olá! Sou **Kerolainy Oliveira**, graduanda em **Engenharia de Software** pela **Universidade Católica de Brasília (UCB)**. Direciono meus estudos e projetos ao desenvolvimento de soluções para **automação de processos**, à **modelagem e administração de bancos de dados** e aos fundamentos de **segurança da informação**, buscando construir sistemas íntegros, eficientes e resilientes.
 
 | Campo | Informações |
 | :--- | :--- |
 | <img src="https://img.shields.io/badge/Formação-F7A8C4?style=flat-square&color=F7A8C4&labelColor=F7A8C4" /> | Bacharelado em Engenharia de Software — UCB |
 | <img src="https://img.shields.io/badge/Localização-FF85B3?style=flat-square&color=FF85B3&labelColor=FF85B3" /> | Brasília, DF — Brasil |
-| <img src="https://img.shields.io/badge/Foco%20Técnico-FFE3EC?style=flat-square&color=FFE3EC&labelColor=FFE3EC" /> | Lógica de Programação, Banco de Dados, Automação e Segurança |
-| <img src="https://img.shields.io/badge/Objetivo-F7A8C4?style=flat-square&color=F7A8C4&labelColor=F7A8C4" /> | Atuar na área de Tecnologia da Informação aplicando boas práticas de desenvolvimento |
+| <img src="https://img.shields.io/badge/Áreas%20de%20Interesse-FFE3EC?style=flat-square&color=FFE3EC&labelColor=FFE3EC" /> | Segurança da Informação (Cibersegurança), Desenvolvimento de Automações e Bancos de Dados |
+| <img src="https://img.shields.io/badge/Objetivo-F7A8C4?style=flat-square&color=F7A8C4&labelColor=F7A8C4" /> | Atuar na área de Tecnologia da Informação aplicando boas práticas de engenharia, dados e segurança |
 
 <br />
 
@@ -59,8 +59,8 @@ Olá! Sou **Kerolainy Oliveira**, graduanda em **Engenharia de Software** pela *
 | Área | O que venho praticando |
 | :--- | :--- |
 | <img src="https://img.shields.io/badge/Linguagem%20C-F7A8C4?style=flat-square&color=F7A8C4&labelColor=F7A8C4" /> | Structs, ponteiros, funções modulares, vetores e manipulação de arquivos |
-| <img src="https://img.shields.io/badge/Banco%20de%20Dados-FF85B3?style=flat-square&color=FF85B3&labelColor=FF85B3" /> | Modelagem conceitual e lógica (DER), SQL e MySQL |
-| <img src="https://img.shields.io/badge/Python-FFE3EC?style=flat-square&color=FFE3EC&labelColor=FFE3EC" /> | Automação de tarefas, lógica e estruturação de scripts |
+| <img src="https://img.shields.io/badge/Banco%20de%20Dados-FF85B3?style=flat-square&color=FF85B3&labelColor=FF85B3" /> | Modelagem conceitual e lógica (DER), SQL, integridade e administração em MySQL |
+| <img src="https://img.shields.io/badge/Python%20%26%20Automação-FFE3EC?style=flat-square&color=FFE3EC&labelColor=FFE3EC" /> | Desenvolvimento de scripts para automação de rotinas, lógica e integração de fluxos |
 | <img src="https://img.shields.io/badge/Versionamento-F7A8C4?style=flat-square&color=F7A8C4&labelColor=F7A8C4" /> | Git, GitHub, organização de repositórios e documentação técnica |
 | <img src="https://img.shields.io/badge/Sistemas%20Embarcados-FF85B3?style=flat-square&color=FF85B3&labelColor=FF85B3" /> | Prototipagem com Arduino e ESP8266 |
 
