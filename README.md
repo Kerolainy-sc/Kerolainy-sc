@@ -1,6 +1,6 @@
 <div align="center">
 
-  <!-- 1. INÍCIO: SAILOR CHIBI MOON (LINK DIRETO DO TENOR) -->
+  <!-- 1. INÍCIO: SAILOR MOON / SAILOR MINI MOON -->
   <img src="https://media1.tenor.com/m/_v4-zTynkzAAAAAC/sailor-moon-sailor-mini-moon.gif" width="240" alt="Sailor Moon Sailor Mini Moon GIF" />
 
   <br /><br />
@@ -63,7 +63,7 @@
 <table>
   <tr>
     <td width="36%" align="center" valign="middle">
-      <!-- 2. O QUE ESTOU APRENDENDO: DIGITANDO NO TECLADO (LINK DIRETO DO TENOR) -->
+      <!-- 2. O QUE ESTOU APRENDENDO: DIGITANDO NO TECLADO -->
       <img src="https://media1.tenor.com/m/fa0h0QDfpCsAAAAC/c-omputy.gif" width="240" alt="Digitando no teclado GIF" />
     </td>
     <td width="64%" valign="top">
@@ -145,8 +145,9 @@
 
   <br /><br />
 
-  <!-- 3. FINAL: OSAKA CLUB PENGUIN (LINK DIRETO DO TENOR) -->
-  <img src="https://media1.tenor.com/m/35OAQbFQdikAAAAC/osaka-club-penguin.gif" width="220" alt="Osaka Club Penguin GIF" />
+  <!-- 3. FINAL: KISS PINK SAILOR MOON -->
+  <!-- Se o GitHub bloquear o link direto do Tenor, salve o .gif e arraste aqui no editor para usar o link user-attachments -->
+  <img src="https://tenor.com/view/kiss-pink-sailor-moon-gif-915846214645705813.gif" width="240" alt="Kiss Pink Sailor Moon GIF" />
 
   <br /><br />
 
