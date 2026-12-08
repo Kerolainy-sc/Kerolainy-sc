@@ -16,22 +16,44 @@ jobs:
     timeout-minutes: 5
 
     steps:
-      - name: Gerar SVG do Pac-Man
+      - name: Gerar Pac-Man
         uses: abozanona/pacman-contribution-graph@main
         with:
           github_user_name: ${{ github.repository_owner }}
 
-      - name: Pintar o Pac-Man em tons de rosa
+      - name: Recolorir SVG em tons de rosa
         run: |
-          for file in dist/*.svg; do
-            # Troca os verdes dos commits por tons de rosa
-            sed -i 's/#9be9a8/#ffb6c1/gi; s/#40c463/#ff85b3/gi; s/#30a14e/#e94b78/gi; s/#216e39/#c71585/gi' "$file"
-            sed -i 's/#0e4429/#880e4f/gi; s/#006d32/#ad1457/gi; s/#26a641/#e91e63/gi; s/#39d353/#ff69b4/gi' "$file"
-            # Troca os quadradinhos vazios e paredes por rosa bem clarinho / vinho
-            sed -i 's/#ebedf0/#fff0f5/gi; s/#161b22/#24131c/gi' "$file"
-          done
+          python3 -c '
+          import glob, re
 
-      - name: Salvar na branch output
+          cores = {
+              "#9be9a8": "#ffb6c1",
+              "#40c463": "#ff85b3",
+              "#30a14e": "#e94b78",
+              "#216e39": "#c71585",
+              "#0e4429": "#880e4f",
+              "#006d32": "#ad1457",
+              "#26a641": "#e91e63",
+              "#39d353": "#ff69b4",
+              "#ebedf0": "#ffe3ec",
+              "#161b22": "#24131c",
+              "#0d1117": "#1a0f15"
+          }
+
+          arquivos = glob.glob("dist/*.svg")
+          print("Arquivos encontrados em dist:", arquivos)
+
+          for arq in arquivos:
+              with open(arq, "r", encoding="utf-8") as f:
+                  conteudo = f.read()
+              for antigo, novo in cores.items():
+                  conteudo = re.sub(re.escape(antigo), novo, conteudo, flags=re.IGNORECASE)
+              with open(arq, "w", encoding="utf-8") as f:
+                  f.write(conteudo)
+              print("Recolorido:", arq)
+          '
+
+      - name: Publicar na branch output
         uses: crazy-max/ghaction-github-pages@v3.1.0
         with:
           target_branch: output
