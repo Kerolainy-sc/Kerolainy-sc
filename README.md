@@ -80,26 +80,17 @@ Olá! Sou **Kerolainy Oliveira**, graduanda em **Engenharia de Software** pela *
 
 <br />
 
+<!-- TÍTULO COLORIDO E ANIMADO CENTRALIZADO: ESTATÍSTICAS & DESEMPENHO -->
+<div align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=22&duration=2600&pause=1200&color=FF5D8F&center=true&vCenter=true&width=580&height=36&lines=%E2%9C%A6+Estat%C3%ADsticas+%26+Desempenho;%E2%9C%A6+Atividade+no+GitHub" alt="Estatísticas e Desempenho animado" />
+</div>
+
+<br />
+
 <div align="center">
 
-### 🌸 Estatísticas & Desempenho no GitHub
-
-  <!-- Card Principal: Commits, Stars, PRs, Issues -->
-  <a href="https://github.com/Kerolainy-sc">
-    <img src="https://github-readme-stats.vercel.app/api?username=Kerolainy-sc&show_icons=true&count_private=true&hide_border=true&bg_color=FFF5F8&title_color=E75480&icon_color=FF85A2&text_color=6D4C57&ring_color=F48FB1" height="175" alt="GitHub Stats" />
-  </a>
-
-  <!-- Card de Linguagens Mais Usadas -->
-  <a href="https://github.com/Kerolainy-sc">
-    <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Kerolainy-sc&layout=compact&hide_border=true&bg_color=FFF5F8&title_color=E75480&text_color=6D4C57" height="175" alt="Top Languages" />
-  </a>
-
-  <br><br>
-
   <!-- Card de Streak (Sequência de Commits e Contribuições) -->
-  <a href="https://github.com/Kerolainy-sc">
-    <img src="https://streak-stats.demolab.com/?user=Kerolainy-sc&hide_border=true&background=FFF5F8&ring=F48FB1&fire=FF69B4&currStreakNum=E75480&sideNums=E75480&currStreakLabel=E75480&sideLabels=6D4C57&dates=9E7B86" alt="GitHub Streak" />
-  </a>
+  <img src="https://streak-stats.demolab.com/?user=Kerolainy-sc&hide_border=true&background=FFF5F8&ring=F48FB1&fire=FF69B4&currStreakNum=E75480&sideNums=E75480&currStreakLabel=E75480&sideLabels=6D4C57&dates=9E7B86" alt="GitHub Streak" />
 
 </div>
 
