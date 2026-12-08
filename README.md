@@ -180,9 +180,9 @@ Olá! Sou **Kerolainy Oliveira**, graduanda em **Engenharia de Software** pela *
 
   <br /><br />
 
-  <!-- Cobrinha Rosa -->
-  <img width="100%" src="https://raw.githubusercontent.com/Kerolainy-sc/Kerolainy-sc/output/github-contribution-grid-snake.svg" alt="Cobrinha rosa" />
-
+ <!-- Pac-Man Rosa -->
+  <img width="100%" src="https://raw.githubusercontent.com/Kerolainy-sc/Kerolainy-sc/output/pacman-contribution-graph.svg" alt="Pac-Man rosa" />
+  
 </div>
 
 <br />
