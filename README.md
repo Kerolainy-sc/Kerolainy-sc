@@ -181,32 +181,6 @@ Olá! Sou **Kerolainy Oliveira**, graduanda em **Engenharia de Software** pela *
     <img alt="Gráfico de contribuições Pac-Man" src="https://raw.githubusercontent.com/Kerolainy-sc/Kerolainy-sc/output/pacman-contribution-graph.svg" width="100%" />
   </picture>
 
-  <br /><br />
-
-  <!-- Resumo de Desempenho em Tabela Rosa Estável -->
-  <table>
-    <thead>
-      <tr>
-        <th align="left">Indicador</th>
-        <th align="left">Resumo</th>
-      </tr>
-    </thead>
-    <tbody>
-      <tr>
-        <td><img src="https://img.shields.io/badge/Perfil-F7A8C4?style=flat-square&color=F7A8C4&labelColor=F7A8C4" /></td>
-        <td><a href="https://github.com/Kerolainy-sc">github.com/Kerolainy-sc</a></td>
-      </tr>
-      <tr>
-        <td><img src="https://img.shields.io/badge/Foco%20Atual-FF85B3?style=flat-square&color=FF85B3&labelColor=FF85B3" /></td>
-        <td>Desenvolvimento em C e Python, modelagem de dados em MySQL e fundamentos de Cibersegurança</td>
-      </tr>
-      <tr>
-        <td><img src="https://img.shields.io/badge/Portfólio-FFE3EC?style=flat-square&color=FFE3EC&labelColor=FFE3EC" /></td>
-        <td>Projetos acadêmicos e práticos na UCB com foco em organização e boas práticas</td>
-      </tr>
-    </tbody>
-  </table>
-
 </div>
 
 <br />
