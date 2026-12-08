@@ -169,37 +169,5 @@ Olá! Sou **Kerolainy Oliveira**, graduanda em **Engenharia de Software** pela *
 
 <div align="center">
 
-  <!-- Cards de Estatísticas e Linguagens (Servidor Estável + Paleta Rosé Pastel) -->
-  <img height="175em" src="https://github-readme-stats-sigma-five.vercel.app/api?username=Kerolainy-sc&show_icons=true&locale=pt-br&bg_color=FFF5F8&title_color=E94B78&icon_color=FF69B4&text_color=6D4C57&border_color=F7A8C4" alt="Estatísticas GitHub" />
-  <img height="175em" src="https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=Kerolainy-sc&layout=compact&langs_count=8&locale=pt-br&bg_color=FFF5F8&title_color=E94B78&text_color=6D4C57&border_color=F7A8C4" alt="Linguagens mais usadas" />
-
-  <br /><br />
-
   <!-- Card de Streak (Sequência de Commits e Contribuições) -->
-  <img src="https://streak-stats.demolab.com/?user=Kerolainy-sc&hide_border=true&background=FFF5F8&ring=F48FB1&fire=FF69B4&currStreakNum=E75480&sideNums=E75480&currStreakLabel=E75480&sideLabels=6D4C57&dates=9E7B86" alt="GitHub Streak" />
-
-  <br /><br />
-
- <!-- Pac-Man Rosa -->
-  <img width="100%" src="https://raw.githubusercontent.com/Kerolainy-sc/Kerolainy-sc/output/pacman-contribution-graph.svg" alt="Pac-Man rosa" />
-  
-</div>
-
-<br />
-
-<div align="center">
-
-  <a href="https://github.com/Kerolainy-sc">
-    <img src="https://img.shields.io/badge/GITHUB-Kerolainy--sc-FFF0F5?style=for-the-badge&logo=github&logoColor=E94B78&labelColor=E94B78&color=FFF0F5" />
-  </a>
-
-  <br /><br />
-
-  <img src="./tenor.gif" width="260" alt="Sailor Moon Kiss Pink" />
-
-  <br /><br />
-
-  <b>Kerolainy Oliveira</b><br />
-  <sub>Engenharia de Software • Universidade Católica de Brasília</sub>
-
-</div>
+  <img src="
