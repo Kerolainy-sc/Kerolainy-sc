@@ -89,8 +89,27 @@ Olá! Sou **Kerolainy Oliveira**, graduanda em **Engenharia de Software** pela *
 
 <div align="center">
 
+  <!-- Cards de Estatísticas e Linguagens em Tons de Rosa -->
+  <table>
+    <tr>
+      <td>
+        <img height="180em" src="https://github-readme-stats.vercel.app/api?username=Kerolainy-sc&show_icons=true&locale=pt-br&bg_color=1f121a&title_color=ff85c2&icon_color=ff1493&text_color=fce4ec&border_color=ff85c2" />
+      </td>
+      <td>
+        <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Kerolainy-sc&layout=compact&langs_count=8&locale=pt-br&bg_color=1f121a&title_color=ff85c2&text_color=fce4ec&border_color=ff85c2" />
+      </td>
+    </tr>
+  </table>
+
+  <br />
+
   <!-- Card de Streak (Sequência de Commits e Contribuições) -->
   <img src="https://streak-stats.demolab.com/?user=Kerolainy-sc&hide_border=true&background=FFF5F8&ring=F48FB1&fire=FF69B4&currStreakNum=E75480&sideNums=E75480&currStreakLabel=E75480&sideLabels=6D4C57&dates=9E7B86" alt="GitHub Streak" />
+
+  <br /><br />
+
+  <!-- Cobrinha Rosa (requer a Action snake.yml ativa) -->
+  <img width="100%" src="https://raw.githubusercontent.com/Kerolainy-sc/Kerolainy-sc/output/github-contribution-grid-snake-dark.svg" alt="Cobrinha rosa" />
 
 </div>
 
