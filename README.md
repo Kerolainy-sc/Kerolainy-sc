@@ -1,8 +1,7 @@
 <div align="center">
 
-  <!-- 1. INÍCIO (Pin 644296290484137816) -->
-  <!-- Dica: abra o pin, clique com o botão direito na imagem/GIF -> "Copiar endereço da imagem" (ou arraste o arquivo direto no editor do GitHub) -->
-  <img src="COLAR_AQUI_LINK_DIRETO_INICIO" width="345" alt="Imagem Inicial" />
+  <!-- 1. INÍCIO: SAILOR CHIBI MOON (LINK DIRETO DO TENOR) -->
+  <img src="https://media1.tenor.com/m/_v4-zTynkzAAAAAC/sailor-moon-sailor-mini-moon.gif" width="240" alt="Sailor Moon Sailor Mini Moon GIF" />
 
   <br /><br />
 
@@ -64,8 +63,8 @@
 <table>
   <tr>
     <td width="36%" align="center" valign="middle">
-      <!-- 2. O QUE ESTOU APRENDENDO (Pin 931260029177448744) -->
-      <img src="COLAR_AQUI_LINK_DIRETO_APRENDENDO" width="345" alt="Estudos e Tecnologia" />
+      <!-- 2. O QUE ESTOU APRENDENDO: DIGITANDO NO TECLADO (LINK DIRETO DO TENOR) -->
+      <img src="https://media1.tenor.com/m/fa0h0QDfpCsAAAAC/c-omputy.gif" width="240" alt="Digitando no teclado GIF" />
     </td>
     <td width="64%" valign="top">
       <p>
@@ -146,8 +145,8 @@
 
   <br /><br />
 
-  <!-- 3. FINAL (Pin 1043568544914266660) -->
-  <img src="COLAR_AQUI_LINK_DIRETO_FINAL" width="345" alt="Imagem Final" />
+  <!-- 3. FINAL: OSAKA CLUB PENGUIN (LINK DIRETO DO TENOR) -->
+  <img src="https://media1.tenor.com/m/35OAQbFQdikAAAAC/osaka-club-penguin.gif" width="220" alt="Osaka Club Penguin GIF" />
 
   <br /><br />
 
