@@ -1,4 +1,4 @@
-name: Gerar Cobrinha Rosa
+name: Gerar Pac-Man Rosa
 
 on:
   schedule:
@@ -16,12 +16,11 @@ jobs:
     timeout-minutes: 5
 
     steps:
-      - name: Gerar SVG da cobrinha em tons de rosa
-        uses: Platane/snk/svg-only@v3
+      - name: Gerar SVG do Pac-Man em tons de rosa
+        uses: abozanona/pacman-contribution-graph@main
         with:
           github_user_name: ${{ github.repository_owner }}
-          outputs: |
-            dist/github-contribution-grid-snake.svg?palette=github-light&color_snake=ff1493&color_dots=#ffe3ec,#ffb6c1,#ff85b3,#e94b78,#c71585
+          theme: pink
 
       - name: Salvar na branch output
         uses: crazy-max/ghaction-github-pages@v3.1.0
