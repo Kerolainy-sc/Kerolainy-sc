@@ -170,4 +170,51 @@ Olá! Sou **Kerolainy Oliveira**, graduanda em **Engenharia de Software** pela *
 <div align="center">
 
   <!-- Card de Streak (Sequência de Commits e Contribuições) -->
-  <img src="
+  <img src="https://streak-stats.demolab.com/?user=Kerolainy-sc&hide_border=true&background=FFF5F8&ring=F48FB1&fire=FF69B4&currStreakNum=E75480&sideNums=E75480&currStreakLabel=E75480&sideLabels=6D4C57&dates=9E7B86" alt="GitHub Streak" />
+
+  <br /><br />
+
+  <!-- Resumo de Desempenho em Tabela Rosa Estável -->
+  <table>
+    <thead>
+      <tr>
+        <th align="left">Indicador</th>
+        <th align="left">Resumo</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><img src="https://img.shields.io/badge/Perfil-F7A8C4?style=flat-square&color=F7A8C4&labelColor=F7A8C4" /></td>
+        <td><a href="https://github.com/Kerolainy-sc">github.com/Kerolainy-sc</a></td>
+      </tr>
+      <tr>
+        <td><img src="https://img.shields.io/badge/Foco%20Atual-FF85B3?style=flat-square&color=FF85B3&labelColor=FF85B3" /></td>
+        <td>Desenvolvimento em C e Python, modelagem de dados em MySQL e fundamentos de Cibersegurança</td>
+      </tr>
+      <tr>
+        <td><img src="https://img.shields.io/badge/Portfólio-FFE3EC?style=flat-square&color=FFE3EC&labelColor=FFE3EC" /></td>
+        <td>Projetos acadêmicos e práticos na UCB com foco em organização e boas práticas</td>
+      </tr>
+    </tbody>
+  </table>
+
+</div>
+
+<br />
+
+<div align="center">
+
+  <a href="https://github.com/Kerolainy-sc">
+    <img src="https://img.shields.io/badge/GITHUB-Kerolainy--sc-FFF0F5?style=for-the-badge&logo=github&logoColor=E94B78&labelColor=E94B78&color=FFF0F5" />
+  </a>
+
+  <br /><br />
+
+  <img src="./tenor.gif" width="260" alt="Sailor Moon Kiss Pink" />
+
+  <br /><br />
+
+  <b>Kerolainy Oliveira</b><br />
+  <sub>Engenharia de Software • Universidade Católica de Brasília</sub>
+
+</div>
