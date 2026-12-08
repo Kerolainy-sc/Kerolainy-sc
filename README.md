@@ -3,7 +3,7 @@
   <!-- INÍCIO: SAILOR COM AS ASINHAS MAIORES E PROPORCIONAIS -->
   <img src="./kawaii-wing-left.gif" width="155" alt="Asa Rosa Esquerda" />
   <img src="https://media1.tenor.com/m/_v4-zTynkzAAAAAC/sailor-moon-sailor-mini-moon.gif" width="320" alt="Sailor Moon Sailor Mini Moon GIF" />
-  <img src="./wing-pink.gif" width="155" alt="Asa Rosa Direita" />
+  <img src="./wing-pink.gif" width="160" alt="Asa Rosa Direita" />
 
   <br /><br />
 
