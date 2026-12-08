@@ -1,7 +1,7 @@
 <div align="center">
 
-  <!-- 1. INÍCIO: SAILOR MOON / SAILOR MINI MOON -->
-  <img src="https://media1.tenor.com/m/_v4-zTynkzAAAAAC/sailor-moon-sailor-mini-moon.gif" width="240" alt="Sailor Moon Sailor Mini Moon GIF" />
+  <!-- 1. INÍCIO: SAILOR MOON / SAILOR MINI MOON (MAIOR) -->
+  <img src="https://media1.tenor.com/m/_v4-zTynkzAAAAAC/sailor-moon-sailor-mini-moon.gif" width="340" alt="Sailor Moon Sailor Mini Moon GIF" />
 
   <br /><br />
 
@@ -62,11 +62,11 @@
 
 <table>
   <tr>
-    <td width="36%" align="center" valign="middle">
-      <!-- 2. O QUE ESTOU APRENDENDO: DIGITANDO NO TECLADO -->
-      <img src="https://media1.tenor.com/m/fa0h0QDfpCsAAAAC/c-omputy.gif" width="240" alt="Digitando no teclado GIF" />
+    <td width="38%" align="center" valign="middle">
+      <!-- 2. O QUE ESTOU APRENDENDO: DIGITANDO NO TECLADO (PROPORCIONAL À TABELA) -->
+      <img src="https://media1.tenor.com/m/fa0h0QDfpCsAAAAC/c-omputy.gif" width="290" alt="Digitando no teclado GIF" />
     </td>
-    <td width="64%" valign="top">
+    <td width="62%" valign="top">
       <p>
         Ferramentas, linguagens e fundamentos que venho praticando em projetos acadêmicos e pessoais:
       </p>
@@ -122,16 +122,23 @@
 
 <img src="https://capsule-render.vercel.app/api?type=rect&height=3&color=0:FFF0F5,50:F7A8C4,100:FFF0F5" width="100%" />
 
-## ✦ Estatísticas no GitHub
+## ✦ Desempenho e commits no GitHub
 
 <div align="center">
 
+  <!-- ESTATÍSTICAS GERAIS E LINGUAGENS -->
   <img height="165em" src="https://github-readme-stats.vercel.app/api?username=Kerolainy-sc&show_icons=true&include_all_commits=true&count_private=true&title_color=E94B78&icon_color=E94B78&text_color=49313D&bg_color=FFF0F5&border_color=F7A8C4" />
   <img height="165em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Kerolainy-sc&layout=compact&langs_count=6&title_color=E94B78&text_color=49313D&bg_color=FFF0F5&border_color=F7A8C4" />
 
   <br /><br />
 
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Kerolainy-sc&bg_color=FFF0F5&color=49313D&line=E94B78&point=49313D&area=true&area_color=F7A8C4&hide_border=false&border_color=F7A8C4" width="95%" />
+  <!-- SEQUÊNCIA DE COMMITS / STREAK -->
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Kerolainy-sc&ring=E94B78&fire=E94B78&currStreakLabel=E94B78&background=FFF0F5&border=F7A8C4&stroke=49313D&dates=49313D&sideNums=49313D&sideLabels=49313D&currStreakNum=49313D" width="95%" alt="GitHub Streak Stats" />
+
+  <br /><br />
+
+  <!-- GRÁFICO DE ATIVIDADES E COMMITS -->
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Kerolainy-sc&bg_color=FFF0F5&color=49313D&line=E94B78&point=49313D&area=true&area_color=F7A8C4&hide_border=false&border_color=F7A8C4" width="95%" alt="GitHub Activity Graph" />
 
 </div>
 
@@ -145,9 +152,8 @@
 
   <br /><br />
 
-  <!-- 3. FINAL: KISS PINK SAILOR MOON -->
-  <!-- Se o GitHub bloquear o link direto do Tenor, salve o .gif e arraste aqui no editor para usar o link user-attachments -->
-  <img src="https://tenor.com/view/kiss-pink-sailor-moon-gif-915846214645705813.gif" width="240" alt="Kiss Pink Sailor Moon GIF" />
+  <!-- 3. FINAL: cole aqui o link direto .gif ou arraste o arquivo .gif no editor do GitHub -->
+  <img src="COLAR_AQUI_LINK_DIRETO_FINAL" width="260" alt="GIF Final" />
 
   <br /><br />
 
