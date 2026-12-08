@@ -169,6 +169,20 @@ Olá! Sou **Kerolainy Oliveira**, graduanda em **Engenharia de Software** pela *
 
 <div align="center">
 
+  <!-- PAINEL DE ESTATÍSTICAS + LINGUAGENS EM TONS DE ROSA -->
+  <img src="https://raw.githubusercontent.com/Kerolainy-sc/Kerolainy-sc/output/stats-pink.svg" alt="Estatísticas e Linguagens em tons de rosa" width="100%" />
+
+  <br /><br />
+
+  <!-- GRÁFICO DE CONTRIBUIÇÕES COM ANIMAÇÃO PAC-MAN EM TONS DE ROSA -->
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Kerolainy-sc/Kerolainy-sc/output/pacman-contribution-graph-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Kerolainy-sc/Kerolainy-sc/output/pacman-contribution-graph.svg">
+    <img alt="Gráfico de contribuições Pac-Man em tons de rosa" src="https://raw.githubusercontent.com/Kerolainy-sc/Kerolainy-sc/output/pacman-contribution-graph.svg" width="100%" />
+  </picture>
+
+  <br /><br />
+
   <!-- Card de Streak (Sequência de Commits e Contribuições) -->
   <img src="https://streak-stats.demolab.com/?user=Kerolainy-sc&hide_border=true&background=FFF5F8&ring=F48FB1&fire=FF69B4&currStreakNum=E75480&sideNums=E75480&currStreakLabel=E75480&sideLabels=6D4C57&dates=9E7B86" alt="GitHub Streak" />
 
