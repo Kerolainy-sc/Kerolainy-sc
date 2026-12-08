@@ -1,14 +1,27 @@
 <div align="center">
 
   <!-- FAIXA SUPERIOR ROSA -->
-  <img src="https://capsule-render.vercel.app/api?type=rect&height=8&color=0:F7A8C4,50:E94B78,100:F7A8C4" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=rect&height=6&color=0:F7A8C4,50:E94B78,100:F7A8C4" width="100%" />
 
   <br />
 
-  <!-- 1. INÍCIO: SAILOR MOON / SAILOR MINI MOON -->
-  <img src="https://media1.tenor.com/m/_v4-zTynkzAAAAAC/sailor-moon-sailor-mini-moon.gif" width="340" alt="Sailor Moon Sailor Mini Moon GIF" />
+  <!-- 1. INÍCIO: ASINHAS ROSAS NAS LATERAIS DA SAILOR -->
+  <!-- Arrasta kawaii-wing-left.gif e wing-pink.gif no editor do GitHub e cola os links user-attachments nos src abaixo -->
+  <table>
+    <tr>
+      <td align="center" valign="middle">
+        <!-- <img src="COLAR_LINK_ASA_ESQUERDA" width="115" alt="Asa Rosa Esquerda" /> -->
+      </td>
+      <td align="center" valign="middle">
+        <img src="https://media1.tenor.com/m/_v4-zTynkzAAAAAC/sailor-moon-sailor-mini-moon.gif" width="320" alt="Sailor Moon Sailor Mini Moon GIF" />
+      </td>
+      <td align="center" valign="middle">
+        <!-- <img src="COLAR_LINK_ASA_DIREITA" width="115" alt="Asa Rosa Direita" /> -->
+      </td>
+    </tr>
+  </table>
 
-  <br /><br />
+  <br />
 
   <!-- TÍTULO ANIMADO -->
   <a href="https://git.io/typing-svg">
@@ -17,25 +30,21 @@
 
   <br />
 
-  <!-- BADGES EM TONS DE ROSA E VINHO -->
+  <!-- BADGES -->
   <img src="https://img.shields.io/badge/Bras%C3%ADlia%2C%20DF-F7A8C4?style=for-the-badge&labelColor=49313D&color=F7A8C4" />
   <img src="https://img.shields.io/badge/UCB-Engenharia%20de%20Software-E94B78?style=for-the-badge&labelColor=49313D&color=E94B78" />
-  <img src="https://img.shields.io/badge/Foco-C%20%7C%20SQL%20%7C%20Python-FF75A0?style=for-the-badge&labelColor=49313D&color=FF75A0" />
   <img src="https://img.shields.io/badge/GitHub-Kerolainy--sc-FFE3EC?style=for-the-badge&labelColor=49313D&color=FFE3EC" />
-
-  <br /><br />
-
-  <img src="https://capsule-render.vercel.app/api?type=rect&height=8&color=0:F7A8C4,50:E94B78,100:F7A8C4" width="100%" />
 
 </div>
 
 <br />
 
-## 🩷 Sobre mim
+<img src="https://capsule-render.vercel.app/api?type=rect&height=4&color=0:F7A8C4,50:E94B78,100:F7A8C4" width="100%" />
 
-<img src="https://capsule-render.vercel.app/api?type=rect&height=3&color=0:E94B78,60:F7A8C4,100:FFF0F5" width="100%" />
-
-<br />
+<!-- TÍTULO COLORIDO: SOBRE MIM -->
+<p align="left">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=22&duration=100000&pause=100000&color=E94B78&vCenter=true&width=420&height=36&lines=%E2%9C%A6+Sobre+mim" alt="Sobre mim" />
+</p>
 
 <table>
   <tr>
@@ -46,19 +55,27 @@
       <br />
       <table width="100%">
         <tr>
-          <td width="32%"><b>🩷 Formação</b></td>
+          <td width="28%">
+            <img src="https://img.shields.io/badge/Formação-E94B78?style=flat-square&labelColor=49313D" />
+          </td>
           <td>Bacharelado em Engenharia de Software — UCB</td>
         </tr>
         <tr>
-          <td><b>🩷 Localização</b></td>
+          <td>
+            <img src="https://img.shields.io/badge/Localização-F7A8C4?style=flat-square&labelColor=49313D" />
+          </td>
           <td>Brasília, DF — Brasil</td>
         </tr>
         <tr>
-          <td><b>🩷 Foco técnico</b></td>
+          <td>
+            <img src="https://img.shields.io/badge/Foco%20Técnico-FF75A0?style=flat-square&labelColor=49313D" />
+          </td>
           <td>Lógica de Programação, Banco de Dados, Automação e Segurança</td>
         </tr>
         <tr>
-          <td><b>🩷 Objetivo</b></td>
+          <td>
+            <img src="https://img.shields.io/badge/Objetivo-FFE3EC?style=flat-square&labelColor=49313D" />
+          </td>
           <td>Atuar na área de Tecnologia da Informação aplicando boas práticas de desenvolvimento</td>
         </tr>
       </table>
@@ -68,25 +85,18 @@
 
 <br />
 
-<div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=rect&height=4&color=0:FFF0F5,25:F7A8C4,50:E94B78,75:F7A8C4,100:FFF0F5" width="85%" />
-</div>
+<img src="https://capsule-render.vercel.app/api?type=rect&height=4&color=0:F7A8C4,50:E94B78,100:F7A8C4" width="100%" />
 
-<br />
-
-## 🩷 Tecnologias e aprendizado
-
-<img src="https://capsule-render.vercel.app/api?type=rect&height=3&color=0:E94B78,60:F7A8C4,100:FFF0F5" width="100%" />
-
-<br />
+<!-- TÍTULO COLORIDO: TECNOLOGIAS E APRENDIZADO -->
+<p align="left">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=22&duration=100000&pause=100000&color=FF5D8F&vCenter=true&width=520&height=36&lines=%E2%9C%A6+Tecnologias+e+aprendizado" alt="Tecnologias e aprendizado" />
+</p>
 
 <table>
   <tr>
     <td width="38%" align="center" valign="middle">
       <!-- 2. O QUE ESTOU APRENDENDO: DIGITANDO NO TECLADO -->
       <img src="https://media1.tenor.com/m/fa0h0QDfpCsAAAAC/c-omputy.gif" width="290" alt="Digitando no teclado GIF" />
-      <br /><br />
-      <img src="https://img.shields.io/badge/Estudos%20Ativos-Engenharia%20%26%20Dados-E94B78?style=flat-square&labelColor=FFF0F5" />
     </td>
     <td width="62%" valign="top">
       <p>
@@ -99,23 +109,33 @@
       <br />
       <table width="100%">
         <tr>
-          <td width="34%"><b>🌸 Linguagem C</b></td>
+          <td width="30%">
+            <img src="https://img.shields.io/badge/Linguagem%20C-E94B78?style=flat-square&labelColor=49313D" />
+          </td>
           <td>Structs, ponteiros, funções modulares, vetores e manipulação de arquivos</td>
         </tr>
         <tr>
-          <td><b>🌸 Banco de Dados</b></td>
+          <td>
+            <img src="https://img.shields.io/badge/Banco%20de%20Dados-F7A8C4?style=flat-square&labelColor=49313D" />
+          </td>
           <td>Modelagem conceitual e lógica (DER), SQL e MySQL</td>
         </tr>
         <tr>
-          <td><b>🌸 Python</b></td>
+          <td>
+            <img src="https://img.shields.io/badge/Python-FF75A0?style=flat-square&labelColor=49313D" />
+          </td>
           <td>Automação de tarefas, lógica e estruturação de scripts</td>
         </tr>
         <tr>
-          <td><b>🌸 Versionamento</b></td>
+          <td>
+            <img src="https://img.shields.io/badge/Versionamento-E94B78?style=flat-square&labelColor=49313D" />
+          </td>
           <td>Git, GitHub, organização de repositórios e documentação técnica</td>
         </tr>
         <tr>
-          <td><b>🌸 Sistemas Embarcados</b></td>
+          <td>
+            <img src="https://img.shields.io/badge/Embarcados-F7A8C4?style=flat-square&labelColor=49313D" />
+          </td>
           <td>Prototipagem com Arduino e ESP8266</td>
         </tr>
       </table>
@@ -125,42 +145,32 @@
 
 <br />
 
-<div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=rect&height=4&color=0:FFF0F5,25:F7A8C4,50:E94B78,75:F7A8C4,100:FFF0F5" width="85%" />
-</div>
+<img src="https://capsule-render.vercel.app/api?type=rect&height=4&color=0:F7A8C4,50:E94B78,100:F7A8C4" width="100%" />
 
-<br />
-
-## 🩷 Projetos em destaque
-
-<img src="https://capsule-render.vercel.app/api?type=rect&height=3&color=0:E94B78,60:F7A8C4,100:FFF0F5" width="100%" />
-
-<br />
+<!-- TÍTULO COLORIDO: PROJETOS EM DESTAQUE -->
+<p align="left">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=22&duration=100000&pause=100000&color=E94B78&vCenter=true&width=480&height=36&lines=%E2%9C%A6+Projetos+em+destaque" alt="Projetos em destaque" />
+</p>
 
 <div align="center">
 
-| Projeto | Descrição | Tecnologias |
+| Projeto | Descrição | Stack |
 | :--- | :--- | :---: |
-| **🍒 Hello Cherry Pet** | Sistema de gerenciamento em terminal para pet shop e clínica veterinária, com autenticação, cadastros relacionais e relatórios financeiros. | `C` `GCC` |
-| **🌸 L.U.N.A.** | Solução voltada à segurança e ao letramento digital feminino desenvolvida colaborativamente em Hackathon. | `Prototipagem` `UX` `IA` |
-| **🩷 Modelagem de Banco de Dados** | Projetos completos de modelagem conceitual e lógica para clínica veterinária e comércio utilizando DER e SQL. | `brModelo` `MySQL` |
-| **🎀 Cantina UCB** | Aplicação de console em C para registro de pedidos, controle de quantidades e cálculo automático de descontos. | `C` `CLI` |
+| <img src="https://img.shields.io/badge/Hello%20Cherry%20Pet-E94B78?style=flat-square&labelColor=49313D" /> | Sistema de gerenciamento em terminal para pet shop e clínica veterinária, com autenticação, cadastros relacionais e relatórios financeiros. | <img src="https://img.shields.io/badge/C-E94B78?style=flat-square&labelColor=49313D" /> <img src="https://img.shields.io/badge/GCC-F7A8C4?style=flat-square&labelColor=49313D" /> |
+| <img src="https://img.shields.io/badge/L.U.N.A.-FF75A0?style=flat-square&labelColor=49313D" /> | Solução voltada à segurança e ao letramento digital feminino desenvolvida colaborativamente em Hackathon. | <img src="https://img.shields.io/badge/Prototipagem-FF75A0?style=flat-square&labelColor=49313D" /> <img src="https://img.shields.io/badge/UX%20%26%20IA-F7A8C4?style=flat-square&labelColor=49313D" /> |
+| <img src="https://img.shields.io/badge/Modelagem%20BD-F7A8C4?style=flat-square&labelColor=49313D" /> | Projetos completos de modelagem conceitual e lógica para clínica veterinária e comércio utilizando DER e SQL. | <img src="https://img.shields.io/badge/brModelo-E94B78?style=flat-square&labelColor=49313D" /> <img src="https://img.shields.io/badge/MySQL-FF75A0?style=flat-square&labelColor=49313D" /> |
+| <img src="https://img.shields.io/badge/Cantina%20UCB-E94B78?style=flat-square&labelColor=49313D" /> | Aplicação de console em C para registro de pedidos, controle de quantidades e cálculo automático de descontos. | <img src="https://img.shields.io/badge/C-E94B78?style=flat-square&labelColor=49313D" /> <img src="https://img.shields.io/badge/CLI-F7A8C4?style=flat-square&labelColor=49313D" /> |
 
 </div>
 
 <br />
 
-<div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=rect&height=4&color=0:FFF0F5,25:F7A8C4,50:E94B78,75:F7A8C4,100:FFF0F5" width="85%" />
-</div>
+<img src="https://capsule-render.vercel.app/api?type=rect&height=4&color=0:F7A8C4,50:E94B78,100:F7A8C4" width="100%" />
 
-<br />
-
-## 🩷 Desempenho e commits no GitHub
-
-<img src="https://capsule-render.vercel.app/api?type=rect&height=3&color=0:E94B78,60:F7A8C4,100:FFF0F5" width="100%" />
-
-<br />
+<!-- TÍTULO COLORIDO: DESEMPENHO E COMMITS NO GITHUB -->
+<p align="left">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=22&duration=100000&pause=100000&color=FF5D8F&vCenter=true&width=560&height=36&lines=%E2%9C%A6+Desempenho+e+commits+no+GitHub" alt="Desempenho e commits no GitHub" />
+</p>
 
 <div align="center">
 
@@ -188,10 +198,10 @@
     <img src="https://img.shields.io/badge/GITHUB-Kerolainy--sc-E94B78?style=for-the-badge&logo=github&logoColor=FFFFFF&labelColor=49313D" />
   </a>
 
-  <!-- 3. FINAL: quando você arrastar o .gif direto no editor do GitHub, cole aqui o link gerado (user-attachments/assets/...) -->
-  <!-- Exemplo: <img src="COLE_AQUI_O_LINK_USER_ATTACHMENTS_DO_GIF_FINAL" width="260" alt="GIF Final" /> -->
-
   <br /><br />
+
+  <!-- 3. FINAL: arrasta o arquivo do beijo da Sailor no editor do GitHub e cola o link user-attachments no src -->
+  <!-- <img src="COLAR_LINK_GIF_FINAL" width="260" alt="Sailor Moon Kiss Pink" /> -->
 
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:F7A8C4,45:E94B78,100:49313D&height=120&section=footer" width="100%" />
 
